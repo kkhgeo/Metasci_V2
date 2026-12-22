@@ -1,0 +1,60 @@
+# Parallel Processing (Subagent)
+
+Read the author's figures, tables, and data yourself, together: what one shows changes how the other
+reads. Consider subagents only for a large set of papers, or of web queries, that can be read
+independently. A handful is quicker to read directly.
+
+## What parallelises, and what does not
+
+| Task | Parallel | Reason |
+|---|---|---|
+| Reading several Knowledge files | Yes | Independent inputs |
+| Reading several PDFs | Yes | Independent inputs |
+| Analysing My Data (figures + tables) | No | Read together, each informs the other |
+| Web search across several queries | Yes | Independent inputs |
+| Skeleton and writing (Phase 3) | No | Requires the merged source set |
+| Verification (Phase 4) | No | Depends on the finished draft |
+
+Where My Data comes first, look at it before dispatching: its patterns decide which literature to read. Derived analysis (Loop 4), Phase 3, and Phase 4 are sequential.
+
+## Subagent prompt — Knowledge file reading
+
+```
+You are analysing an academic Knowledge markdown file.
+
+Extract every Claim + Citation pair relevant to the topic "[topic]".
+
+Assign each pair one category:
+- Theoretical Foundations
+- Empirical Precedents
+- Methodological Heritage
+- Contextual Knowledge
+- Critical Discourse
+
+File:
+[file contents]
+
+Return a table and nothing else:
+| Claim | Citation | Category | Source |
+|-------|----------|----------|--------|
+
+Copy each Claim as the source states it. These are notes for the writer,
+not draft prose — the writer restates them. Preserve the original's hedging
+level and scope so the restatement can too.
+```
+
+## Subagent prompt — PDF reading
+
+Use the same shape, substituting the PDF path for the file contents and adding:
+
+```
+Record the page or section each Claim came from, so the writer can verify it
+against the original during check V3.
+```
+
+## Merging returns
+
+Collect every subagent's table into one list before the skeleton. Where two
+subagents returned the same Claim from different sources, keep both rows —
+independent support for one claim is worth recording, and the skeleton decides
+whether to cite one or both.

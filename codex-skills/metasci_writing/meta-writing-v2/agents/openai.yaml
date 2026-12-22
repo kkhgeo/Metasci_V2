@@ -1,0 +1,4 @@
+interface:
+  display_name: "Meta Writing V2"
+  short_description: "Draft a manuscript section that does not exist yet, from the user's own figures, tables, and data together with prior-literature sources"
+  default_prompt: "Use $meta-writing-v2 for this task."

@@ -1,0 +1,12 @@
+{
+  "name": "metasci-v2",
+  "description": "METASCI skills, reviewed one at a time. Holds only skills that have been checked; the first is meta-writing-v2.",
+  "version": "2.0.0",
+  "author": {
+    "name": "KKH"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/kkhgeo/Metasci_V2",
+  "keywords": ["research", "academic-writing", "manuscript"],
+  "skills": ["./skills/metasci_writing"]
+}
