@@ -26,8 +26,9 @@ and interprets. **Knowledge Sources** are prior studies: Knowledge files, PDFs, 
 comparison and evidence. Keep the two distinct in the text (Phase 3, Core Rules).
 
 Use the Knowledge files to find what is known and where. They are an index and a memory aid, not the
-authority: for a claim the paragraph rests on, open the paper itself when it is available. Search the
-web for what neither covers.
+authority: for a claim the paragraph rests on, open the paper itself when it is available. In a file from
+extraction-knowledge-v2, the `Quote` and `Page` columns show where to look. Search the web for what
+neither covers.
 
 ---
 
@@ -312,7 +313,7 @@ structure map, the row of the paragraph in hand is the skeleton: add the evidenc
 in Phase 2. Without one, follow the section manual for order.
 
 Before drafting, check the claims the skeleton rests on against their sources. A claim taken
-from a Knowledge file is secondhand (Constraints, Secondary citations). Drop or narrow what the
+from a Knowledge file is secondhand unless it stands under Own Findings (Constraints, Secondary citations). Drop or narrow what the
 source does not support. If that is the claim the map gives the paragraph, follow **Write one paragraph
 at a time**.
 
@@ -471,7 +472,9 @@ a self-report: it can say that this run found no issue, not that the text is cor
   original author, confirm the claim against the original work. If the original is not
   available, either cite it as reported (`as reported in [Knowledge source]`) or mark the
   pair `[unverified secondary citation]`. Never present an unchecked secondhand citation
-  as if the original had been read.
+  as if the original had been read. Rows under **Own Findings** are different: the source is the
+  extracted paper itself, so cite that paper. State a `result`, attribute an `interpretation` to its
+  authors, and check the quotation and page when the paragraph rests on it
 
 ### Interpretation Boundary
 - Map every causal or mechanistic statement to the study analysis, inspected literature,
@@ -498,4 +501,4 @@ a self-report: it can say that this run found no issue, not that the text is cor
 
 ---
 
-**Version**: 2.1.2 (2026-12-23). Sends reviews to meta-review-v2 and styling to meta-styling-v2. Reads the map format of meta-writing-mapping-v2 3.0.0.
+**Version**: 2.2.0 (2026-12-23). Reads the files of extraction-knowledge-v2. Sends reviews to meta-review-v2 and styling to meta-styling-v2. Reads the map format of meta-writing-mapping-v2 3.0.0.

@@ -106,12 +106,13 @@
 
 1. Knowledge 파일 읽기 (Loop 2의 패턴과 섹션 매뉴얼이 요구하는 내용을 기준으로 고른다)
 2. 요청 섹션/주제 관련 카테고리 추출:
+   - Own Findings (추출한 논문 자신의 발견. 인용은 그 논문)
    - Theoretical Foundations (이론적 기반)
    - Empirical Precedents (실증적 선례)
    - Methodological Heritage (방법론적 유산)
    - Contextual Knowledge (맥락 지식)
    - Critical Discourse (비판적 담론)
-3. Claim + Citation 쌍으로 저장
+3. Claim + Citation 쌍으로 저장. Own Findings는 `Kind`(result, interpretation, method, limitation)도 적는다
 4. 소스 표기: [Knowledge]
 
 ### 추출 형식
@@ -335,7 +336,7 @@ publication."
 
 추출 대상:
 - 지식 추출 섹션의 테이블 (있으면)
-- Knowledge Claim / Reference (APA) / Section 열
+- Knowledge Claim / Reference (APA) / Section 열. 있으면 Kind / Quote / Page 열도
 - 테이블이 없으면 본문에서 핵심 주장 + 인용 쌍 추출
 
 출력:

@@ -25,6 +25,7 @@ You are analysing an academic Knowledge markdown file.
 Extract every Claim + Citation pair relevant to the topic "[topic]".
 
 Assign each pair one category:
+- Own Findings (what the extracted paper itself found; the citation is that paper)
 - Theoretical Foundations
 - Empirical Precedents
 - Methodological Heritage
@@ -35,8 +36,10 @@ File:
 [file contents]
 
 Return a table and nothing else:
-| Claim | Citation | Category | Source |
-|-------|----------|----------|--------|
+| Claim | Citation | Category | Kind | Page | Source |
+|-------|----------|----------|------|------|--------|
+
+Fill Kind and Page when the file has those columns.
 
 Copy each Claim as the source states it. These are notes for the writer,
 not draft prose — the writer restates them. Preserve the original's hedging

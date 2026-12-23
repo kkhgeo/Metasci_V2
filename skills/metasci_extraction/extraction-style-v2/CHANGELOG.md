@@ -1,5 +1,9 @@
 # CHANGELOG — extraction-style-v2
 
+## 4.0.3 (2026-12-23)
+
+- 지식을 추출하는 스킬의 이름을 `extraction-knowledge-v2`로 바꿔 적었다. 동작은 그대로다.
+
 ## 4.0.2 (2026-12-23)
 
 - 문체를 맞추는 스킬의 이름을 `meta-styling-v2`로 바꿔 적었다. 동작은 그대로다.
