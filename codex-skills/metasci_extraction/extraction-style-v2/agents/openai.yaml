@@ -1,0 +1,4 @@
+interface:
+  display_name: "Extraction Style V2"
+  short_description: "Build a reusable style corpus from reference papers (PDF): one folder per paper with clean text by section, every word and recurrent phrase counted by script, s"
+  default_prompt: "Use $extraction-style-v2 for this task."
