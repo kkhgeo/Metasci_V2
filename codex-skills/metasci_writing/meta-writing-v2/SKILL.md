@@ -9,7 +9,7 @@ description: >
   prose ("이 그림 기반으로 써줘", "Figure 해석해줘").
   Not for text that already exists — rewriting a paragraph goes to meta-rewriting,
   review of an existing draft, its argument and its sentences, to meta-review-v2,
-  section order and outline to meta-writing-mapping-v2, style to meta-styling. A section to be written in
+  section order and outline to meta-writing-mapping-v2, style to meta-styling-v2. A section to be written in
   Korean goes to meta-writing-korean. Successor to meta-writing: when both are installed, use this one.
 ---
 
@@ -503,4 +503,4 @@ a self-report: it can say that this run found no issue, not that the text is cor
 
 ---
 
-**Version**: 2.1.1 (2026-12-23). Sends reviews to meta-review-v2. Reads the map format of meta-writing-mapping-v2 3.0.0.
+**Version**: 2.1.2 (2026-12-23). Sends reviews to meta-review-v2 and styling to meta-styling-v2. Reads the map format of meta-writing-mapping-v2 3.0.0.

@@ -6,13 +6,13 @@ description: >
   "초고 점검", "논증 리뷰", "논증 점검", "심의해줘", "문장 점검", "draft review", "argument review". Reads
   outline.md when there is one. Reference papers are optional: with an extraction-style or
   extraction-logic corpus it also shows how those papers handle the same situation. Not for
-  rewriting one paragraph on request (meta-rewriting), matching wording to a corpus (meta-styling),
+  rewriting one paragraph on request (meta-rewriting), matching wording to a corpus (meta-styling-v2),
   order and outline (meta-writing-mapping-v2), whether a phrase is attested (meta-review-evidence),
   or Korean prose (meta-rewriting-korean). Successor to meta-review: when both are installed, use
   this one.
 allowed-tools: [Read, Write, Edit, Glob, Grep, Agent]
 metadata:
-  version: "4.0.0"
+  version: "4.0.1"
 ---
 
 # Meta Review V2
@@ -137,7 +137,7 @@ in one place, and the other points to it.
   the passages they accepted.
 - If an accepted change alters what the map says, list it as a decision to enter in the map.
   `meta-writing-mapping-v2` enters it when the author asks.
-- Matching the accepted text to the wording of reference papers is the work of `meta-styling`.
+- Matching the accepted text to the wording of reference papers is the work of `meta-styling-v2`.
 
 ## Narrower requests
 
@@ -149,4 +149,4 @@ in one place, and the other points to it.
 
 ---
 
-**Version**: 4.0.0 (2026-12-23). Reworked from meta-review 3.1.0. See `CHANGELOG.md`.
+**Version**: 4.0.1 (2026-12-23). Reworked from meta-review 3.1.0. See `CHANGELOG.md`.

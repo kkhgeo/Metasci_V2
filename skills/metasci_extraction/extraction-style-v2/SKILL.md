@@ -6,9 +6,9 @@ description: |
   style vocabulary, and a one-page Style Card. Use when the user wants to extract style or structure
   from papers, or words, phrases, or terms: "스타일 추출", "문체 추출", "이 논문들 스타일 뽑아줘",
   "구조 분석", "단어 추출", "어휘 추출", "표현 추출", "용어 추출", "용어집", "extract style",
-  "lexical bundle", "n-gram", "term extraction". meta-styling and meta-review-v2 read the result.
+  "lexical bundle", "n-gram", "term extraction". meta-styling-v2 and meta-review-v2 read the result.
   Prefer this over extraction-style when both are installed. Not for what a paper claims or cites
-  ("지식 추출": extraction-knowledge) or for applying a style to a draft (meta-styling).
+  ("지식 추출": extraction-knowledge) or for applying a style to a draft (meta-styling-v2).
 allowed-tools: [Read, Write, Edit, Bash, Glob, Grep, Agent]
 ---
 
@@ -133,4 +133,4 @@ Say in the report that the folder is not yet a complete corpus entry.
 
 ---
 
-**Version**: 4.0.1 (2026-12-23). Reworked from extraction-style 3.1.0. See `CHANGELOG.md`.
+**Version**: 4.0.2 (2026-12-23). Reworked from extraction-style 3.1.0. See `CHANGELOG.md`.

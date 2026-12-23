@@ -9,7 +9,7 @@ The glossary lists the paper's domain terms, typed and defined from context. It 
 
 Lens T is optional. Run it when the user wants terminology ("용어 추출", "전문용어",
 "용어집", "glossary", "단어 최대한 추출"), or when a downstream skill needs to check term
-accuracy (`meta-styling` Gate 1 term inventory). It runs after Stage 0,
+accuracy (`meta-styling-v2` Gate 1 term inventory). It runs after Stage 0,
 `wordlist.py` and `phrases.py`, and is independent of Lenses A, W and C.
 
 ---

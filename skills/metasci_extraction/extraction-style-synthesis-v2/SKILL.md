@@ -3,11 +3,11 @@ name: extraction-style-synthesis-v2
 description: |
   Count an existing style corpus (three or more papers extracted with extraction-style-v2) across its
   papers: in how many papers each phrase, word, connective, and sentence-frame type occurs, by section
-  and venue. Then write one profile per section and name the papers worth reading closely. meta-styling
+  and venue. Then write one profile per section and name the papers worth reading closely. meta-styling-v2
   reads the result. Triggers: "코퍼스 종합", "스타일 종합", "종합 프로필 만들어줘", "코퍼스 종합 다시
   해줘", "corpus synthesis", "synthesize the corpus". Prefer this over extraction-style-synthesis when
   both are installed. Not for extracting papers from PDF (extraction-style-v2), applying a style to a
-  draft (meta-styling), or fewer than three papers.
+  draft (meta-styling-v2), or fewer than three papers.
 allowed-tools: [Read, Write, Edit, Bash, Glob, Grep, Agent]
 ---
 
@@ -113,4 +113,4 @@ Never pool two corpora into one table.
 
 ---
 
-**Version**: 2.0.0 (2026-12-23). Reworked from extraction-style-synthesis 1.0.0. See `CHANGELOG.md`.
+**Version**: 2.0.1 (2026-12-23). Reworked from extraction-style-synthesis 1.0.0. See `CHANGELOG.md`.
