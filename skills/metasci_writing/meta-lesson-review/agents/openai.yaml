@@ -1,0 +1,4 @@
+interface:
+  display_name: "Meta Lesson Review"
+  short_description: "Record lessons from revisions, then review by them"
+  default_prompt: "Use $meta-lesson-review for this task."
