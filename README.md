@@ -9,6 +9,7 @@
 |---|---|---|
 | `meta-writing-mapping-v2` | 원고의 구성(단락의 역할, 순서, 근거)을 정해 `outline.md`에 남긴다 | METASCI `meta-writing-mapping` 2.8.0 |
 | `meta-writing-v2` | 그림, 표, 데이터와 선행 문헌으로 논문 섹션의 초안을 쓴다 | METASCI `meta-writing` 1.13.0 |
+| `meta-review-v2` | 초고의 논증이 서는지, 문장이 분명한지 점검한다. 참조 논문은 없어도 된다 | METASCI `meta-review` 3.1.0 |
 
 이름에 `v2`가 붙어 있어 옛 스킬과 나란히 설치할 수 있습니다.
 

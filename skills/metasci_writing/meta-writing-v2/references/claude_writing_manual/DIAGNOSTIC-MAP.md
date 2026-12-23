@@ -2,7 +2,7 @@
 
 > **2026-12-06:** `meta-proofreading` is retired. Its writing manual is kept at
 > `legacy-skills/meta-proofreading/writing-manual/` of the METASCI repository (not installed), and its
-> argument checks are distilled in `meta-review/references/argument_checks.md`. The comparison
+> argument checks are distilled in `meta-review-v2/references/argument_checks.md`. The comparison
 > below records how the two bases relate; the rulings in *Precedence* still stand.
 
 > **2026-12-12 operational precedence:** `04_results.md` part 3 governs Results interpretation and its boundary with Discussion. It supersedes

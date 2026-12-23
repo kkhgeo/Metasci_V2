@@ -1,0 +1,4 @@
+interface:
+  display_name: "Meta Review V2"
+  short_description: "Review a draft's argument, then its sentences"
+  default_prompt: "Use $meta-review-v2 for this task."
