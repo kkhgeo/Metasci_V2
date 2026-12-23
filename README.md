@@ -7,9 +7,10 @@
 
 | 스킬 | 하는 일 | 옮겨 온 판 |
 |---|---|---|
+| `meta-writing-mapping-v2` | 원고의 구성(단락의 역할, 순서, 근거)을 정해 `outline.md`에 남긴다 | METASCI `meta-writing-mapping` 2.8.0 |
 | `meta-writing-v2` | 그림, 표, 데이터와 선행 문헌으로 논문 섹션의 초안을 쓴다 | METASCI `meta-writing` 1.13.0 |
 
-이름에 `v2`가 붙어 있어 옛 `meta-writing`과 나란히 설치할 수 있습니다.
+이름에 `v2`가 붙어 있어 옛 스킬과 나란히 설치할 수 있습니다.
 
 ## 설치
 
@@ -24,7 +25,7 @@ Claude Code에는 `~/.claude/skills/`, Codex에는 `~/.codex/skills/`에 링크�
 무엇을 할지 보여주기만 합니다. 링크이므로 갱신은 `git pull`이면 됩니다. Windows에서는 개발자 모드나
 관리자 권한이 필요합니다.
 
-링크를 쓰지 않으려면 `skills/metasci_writing/meta-writing-v2` 폴더를 통째로 `~/.claude/skills/`에
+링크를 쓰지 않으려면 `skills/metasci_writing/` 안의 스킬 폴더를 통째로 `~/.claude/skills/`에
 복사합니다. claude.ai에서 쓰려면 같은 폴더를 zip으로 묶어 스킬로 올립니다.
 
 ## 고칠 때

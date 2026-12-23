@@ -1,0 +1,4 @@
+interface:
+  display_name: "Meta Writing Mapping V2"
+  short_description: "Plan manuscript structure, evidence, and connections"
+  default_prompt: "Use $meta-writing-mapping-v2 for this task."
