@@ -16,7 +16,7 @@ sentence.
 |---|---|
 | How do I write this section? (contents, structure, phrasing) | `00_universal.md` + the section file here, and `../section_guides/common.md` |
 | What is wrong with this paragraph? (single-paragraph diagnosis) | `meta-rewriting/references/section-checklists.md` |
-| Does this section's argument hold? (move analysis, claim strength) | `meta-review/references/argument_checks.md` |
+| Does this section's argument hold? (move analysis, claim strength) | `meta-review-v2/references/argument_checks.md` |
 | Why is this sentence hard to read? (reader cognition) | `meta-rewriting/references/principles.md` |
 | **I need the actual quote, its source, and whether it was verified** | **here** |
 | **The sources disagree and there is no correct answer** | **`DECISIONS.md`** |
@@ -25,7 +25,7 @@ The `meta-proofreading` writing manual is grounded in genre-analysis literature 
 not contain — Swales CARS, Yang & Allison move analysis, Hyland metadiscourse, Daneš thematic
 progression. Where it and this folder overlap on a norm, **it is the better reference.** Come here
 for the evidence, not for the ruling. `meta-proofreading` was retired on 2026-12-06: its argument
-checks live on in `meta-review/references/argument_checks.md`, and the full manual, style chapters
+checks live on in `meta-review-v2/references/argument_checks.md`, and the full manual, style chapters
 included, is kept at `legacy-skills/meta-proofreading/writing-manual/` of the METASCI repository, which is
 not installed with the skills.
 
