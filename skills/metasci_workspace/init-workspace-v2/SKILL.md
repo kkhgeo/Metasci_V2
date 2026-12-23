@@ -82,9 +82,12 @@ First copy `CLAUDE.md` and `AGENTS.md` into `old_rules/`. If that folder exists,
    - outside the blocks, a line that only points to `AGENT_communication.md`, `AGENT_review_lessons.md`,
      or `REVIEW_LESSONS.md`.
 
-   Before removing them, look for what the author added or changed there. You may not have the original to
-   compare with, so list every rule in the old text that `rules.md` does not cover and ask which to keep.
-   Put those in `rules.md`. Text outside the blocks, such as `## Project-Specific`, stays where it is.
+   Before removing them, find what the author added or changed. `references/older_rules/` holds the text those
+   skills installed, one file per version. Compare the old text with the version that differs least, by
+   `diff`, not by eye. Put the author's own lines in `rules.md` where they belong and show them; if one
+   contradicts a lesson or another rule, ask which holds. Do not carry over an unchanged old rule:
+   `rules.md` replaces it. Text outside the blocks, such as `## Project-Specific`, stays where it is.
+   Lines that stand in only one of the two files are the author's too.
 2. **`AGENT_communication.md`.** Move it into the same `old_rules/` folder once its additions are handled in
    the same way.
 3. **Older lessons**, in `review_lessons/` or `REVIEW_LESSONS.md`. An old line reads
