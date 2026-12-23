@@ -1,0 +1,4 @@
+interface:
+  display_name: "Init Review Lessons V2"
+  short_description: "Set up a manuscript folder to record lessons"
+  default_prompt: "Use $init-review-lessons-v2 for this task."

@@ -1,13 +1,15 @@
 ---
 name: meta-lesson-review
 description: >
-  Remember what the author's own revisions teach, and review a draft against it. Never writes or
-  rewrites manuscript text. Recording: while the author revises, keep lessons in lessons.md
-  ("배울점 기록해줘", "기록 시작", "배울점 정리해줘", "이거 기억해둬" about their writing). Reviewing: find
-  only the places in a draft that go against the recorded lessons ("배울점으로 검토해줘",
-  "기록한 걸로 리뷰해줘", or "검토해줘" in a conversation where recording is on). English and Korean
-  drafts. Not for a general review of the argument or sentences (meta-review-v2), drafting
-  (meta-writing-v2), or matching reference papers (meta-styling-v2).
+  Remember what the author's revisions teach, and review a draft against it. Never writes or
+  rewrites manuscript text. Recording: while the author revises, or decides on another AI's review,
+  keep lessons in lessons.md ("배울점 기록해줘", "기록 시작", "배울점 정리해줘", "이거 기억해둬" about their
+  writing, or a standing rule in CLAUDE.md or AGENTS.md). Reviewing: find only the places in a draft
+  that go against the recorded lessons ("배울점으로 검토해줘", "기록한 걸로 리뷰해줘", or "검토해줘" where
+  there is a lessons.md). English and Korean drafts. Not for setting up a folder so that recording
+  starts by itself (init-review-lessons-v2), a general review of the argument or
+  sentences ("리뷰해줘", meta-review-v2), drafting (meta-writing-v2), or matching reference papers
+  (meta-styling-v2).
 allowed-tools: [Read, Write, Edit, Glob, Grep]
 metadata:
   version: "1.0.0"
@@ -34,38 +36,59 @@ files do not outlast the conversation here, say so and give the author the file 
 ```markdown
 # 배울점
 
-## [배울점을 한 문장으로. 초고를 보고 지켰는지 가릴 수 있게]
+## 확인할 것
+
+### [배울점을 한 문장으로. 초고를 보고 지켰는지 가릴 수 있게]
 - 까닭: [저자가 말한 이유, 또는 "추정: …"]
 - 적용: [모든 글 | 이 원고], [모든 섹션 | Results 등], [조건이 있으면 조건]
 - 본보기: "[고치기 전]" → "[저자가 고친 뒤]" ([섹션과 단락], YYYY-MM-DD)
+- 출처: [저자 | 다른 AI의 리뷰]
 - 다시 나온 곳: [섹션과 단락], YYYY-MM-DD
 - 상태: [확인됨 | 추정]
+
+## 받지 않는 제안
+
+### [어떤 제안을 받지 않는지 한 문장으로]
+- 까닭, 적용, 출처, 다시 나온 곳, 상태: 위와 같다
 ```
 
+- `확인할 것` holds what a draft should do. `받지 않는 제안` holds suggestions the author has turned
+  down, so that nobody makes them again.
 - `본보기` keeps the author's actual words, shortened to the part that shows the change. If the author
   only stated a rule, write what they said instead. Never make up an example.
-- `확인됨` means the author stated the lesson or agreed to it. Everything else is `추정`.
+- `확인됨` means the author stated the lesson, agreed to it, or decided the review finding it comes
+  from. Everything else is `추정`.
 - `이 원고` is for what holds only here, such as a term chosen for this paper. Use `모든 글` only if the
   author said so or the reason plainly does not depend on this paper.
-- Leave out `다시 나온 곳` until there is a second time.
+- Leave out `다시 나온 곳` until there is a second time, and any other line you have nothing for.
+
+If the folder still has a `review_lessons/` folder from the older skill, read it too when reviewing,
+and say once that `init-review-lessons-v2` can move it into `lessons.md`. Do not write to it.
 
 For a new manuscript without the file, the author may name an earlier `lessons.md`. Copy only the
 lessons marked `모든 글`.
 
 ## Recording
 
-Start when the author asks, and say in one line that recording is on and where the file is. It stays on
-for this conversation until the author ends it. Read the existing lessons first.
+Start when the author asks, or when a rule in `CLAUDE.md` or `AGENTS.md` says to. Say in one line that
+recording is on and where the file is. It stays on for this conversation until the author ends it.
+Read the existing lessons first.
 
 **What to learn from**, strongest first:
 
 1. a rule or reason the author states;
 2. a suggestion the author refuses or corrects;
-3. a change the author makes, seen by comparing the text before and after.
+3. a finding in another AI's review (ChatGPT, Gemini, and so on) that the author accepts or declines;
+4. a change the author makes, seen by comparing the text before and after.
 
 You see only what reaches the conversation or its files. If the author revises elsewhere, compare the
-two versions when they give them. Text the author merely accepted from an assistant is not a lesson,
-because it shows the assistant's habit and not the author's.
+two versions when they give them. Apart from 3, text the author merely accepted from an assistant is
+not a lesson, because it shows the assistant's habit and not the author's.
+
+**Another AI's review.** Judging its findings and applying them is not part of recording. Wait for the
+author's decision on each finding, then record what the decision teaches: an accepted finding under
+`확인할 것`, a declined one under `받지 않는 제안` with the author's reason. A finding they have not
+decided leaves nothing.
 
 **What counts as a lesson.** It must help with a sentence the author has not written yet. Leave out
 typing errors, corrected numbers, and changes of fact, unless they show a repeated kind of mistake. Ask
@@ -75,7 +98,7 @@ things, write the narrower one as `추정`.
 
 **Entering it:**
 
-- The same lesson again: add the place under `다시 나온 곳`. Do not make a second entry.
+- The same lesson again, from any source: add the place under `다시 나온 곳`. Do not make a second entry.
 - It conflicts with a recorded one: if a condition explains both, such as the section, write the
   condition into each. Otherwise the author's latest statement wins, so replace the old entry and say
   so. If the conflict rests only on a change without a stated reason, ask which one holds.
@@ -96,10 +119,13 @@ missed, merge entries that say the same thing, and show the new and changed less
    above a lesson for `모든 글`. If there are no lessons, say so and stop. Do not review from general
    writing advice instead. `meta-review-v2` does that.
 2. **Choose the lessons that apply** to this manuscript, section, and condition.
-3. **Check every sentence against each of them,** then the paragraph as a whole. The words need not
-   resemble the example. What matters is whether the same thing is wrong for the same reason.
-4. **Test each finding.** Keep it only if you can quote the passage and say how the reason in the lesson
-   holds there. Drop a mere resemblance. A lesson marked `추정` gives a question, not a problem.
+3. **Check every sentence against each of those under `확인할 것`,** then the
+   paragraph as a whole. The words need not resemble the example. What matters is whether the same
+   thing is wrong for the same reason.
+4. **Test each finding.** Drop it if acting on it would mean taking a suggestion listed under
+   `받지 않는 제안`. That list only removes findings and never makes one. Keep a finding only
+   if you can quote the passage and say how the reason in the lesson holds there. Drop a mere
+   resemblance. A lesson marked `추정` gives a question, not a problem.
 5. **Report** in the conversation:
    - **총평.** One or two sentences: how many problems, and which lesson is missed most.
    - **문제점.** Those that mislead the reader first. For each, the place in words ("둘째 단락의 마지막
