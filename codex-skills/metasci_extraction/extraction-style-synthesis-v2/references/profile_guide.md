@@ -2,7 +2,7 @@
 
 Stage 1 left tables in `<corpus>/synthesis/`. Stage 2 turns them, together with the
 papers' own analyses, into one profile file per section and one entry file. The reader of
-these files is `meta-styling`, at the moment it has a draft section in front of it and
+these files is `meta-styling-v2`, at the moment it has a draft section in front of it and
 must decide which of the corpus's habits fit. Write for that reader: what the papers do in
 this section, how many of them, where to look.
 

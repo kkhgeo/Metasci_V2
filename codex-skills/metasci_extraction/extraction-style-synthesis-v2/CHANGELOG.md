@@ -1,5 +1,9 @@
 # CHANGELOG — extraction-style-synthesis-v2
 
+## 2.0.1 (2026-12-23)
+
+- 문체를 맞추는 스킬의 이름을 `meta-styling-v2`로 바꿔 적었다. 동작은 그대로다.
+
 ## 2.0.0 (2026-12-23)
 
 METASCI의 `extraction-style-synthesis` 1.0.0을 점검해 고치고 Metasci_V2로 옮겼다 (사용자 결정 "모두 고쳐서

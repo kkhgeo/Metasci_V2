@@ -1,0 +1,4 @@
+interface:
+  display_name: "Meta Styling V2"
+  short_description: "Revise an English draft so that its structure and wording follow reference papers whose style has already been extracted (an extraction-style-v2 corpus), withou"
+  default_prompt: "Use $meta-styling-v2 for this task."

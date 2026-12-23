@@ -7,7 +7,7 @@ Capture the *shape* of the paper: how sections are built, how paragraphs relate,
 rhetorical mould of every sentence. This is the structural half of style — Lens W covers
 the lexical half, Lens C selects from both.
 
-> The frame codes A–L below are also listed in `meta-styling`'s `frame-codes.md`. Keep the codes and
+> The frame codes A–L below are also listed in `meta-styling-v2`'s `frame-codes.md`. Keep the codes and
 > names as they are, or a draft and its corpus will use different names for the same sentence.
 
 ---
