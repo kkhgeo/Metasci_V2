@@ -14,8 +14,8 @@
 | `extraction-style-synthesis-v2` | 추출한 논문 3편 이상을 함께 세어 섹션별 문체 프로필을 만든다 | METASCI `extraction-style-synthesis` 1.0.0 |
 | `meta-styling-v2` | 초고의 구조와 표현을 참조 논문의 문체에 맞춘다. 내용이 그대로인지 확인한다 | METASCI `meta-styling` 5.2.1 |
 | `extraction-knowledge-v2` | 논문 PDF에서 그 논문의 발견과 인용한 지식을 원문 문장, 쪽수와 함께 뽑는다 | METASCI `extraction-knowledge` |
-| `meta-lesson-review` | 저자가 글을 고치거나 다른 AI의 리뷰를 판단하는 동안 배울점을 `lessons.md`에 기록하고, 검토를 요청하면 그 배울점에 어긋나는 곳만 찾는다. 글은 쓰지 않는다 | 새로 만듦 |
-| `init-review-lessons-v2` | 논문 폴더에 `lessons.md`와 자동 기록 규칙을 넣는다. 옛 `review_lessons/`의 교훈을 옮긴다 | METASCI `init-review-lessons` |
+| `meta-lesson-review` | 글, 분석, 그림, 코드를 저자가 바로잡을 때 배울점을 `lessons.md`에 기록하고, 검토를 요청하면 그 배울점에 어긋나는 곳만 찾는다. 글은 쓰지 않는다 | 새로 만듦 |
+| `init-workspace-v2` | 연구 폴더에 고쳐 쓸 수 있는 작업 규칙(`rules.md`)과 `lessons.md`를 넣는다. 옛 init 스킬로 만든 폴더를 옮긴다 | METASCI `init-research-principles`, `init-writing-workspace`, `init-communication-rules`, `init-review-lessons` |
 
 옮겨 온 스킬은 이름에 `v2`가 붙어 있어 옛 스킬과 나란히 설치할 수 있습니다.
 

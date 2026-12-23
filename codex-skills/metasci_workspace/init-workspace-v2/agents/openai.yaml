@@ -1,0 +1,4 @@
+interface:
+  display_name: "Init Workspace V2"
+  short_description: "Set up a project folder with editable working rules"
+  default_prompt: "Use $init-workspace-v2 for this task."
