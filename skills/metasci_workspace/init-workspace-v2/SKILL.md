@@ -16,7 +16,10 @@ metadata:
 
 # Init Workspace V2
 
-Prepare one project folder. Everything lives in that folder, so each study can have its own rules.
+Prepare one project folder. Everything lives in that folder, so each study can have its own rules. This skill
+settles how the AI works and talks there. How to review a manuscript, how a section is built, and where
+results go belong to the skills that do that work and to `outline.md`: do not put them in `rules.md` unless the
+author asks.
 
 | File | Holds | Who changes it |
 |---|---|---|
@@ -36,7 +39,6 @@ Talk to the author in their language, Korean by default.
      Show it and ask.
    - Files from the older skills: do **Upgrade** along with the steps below.
 2. **Ask once**, in one message, with your proposal already filled in, so that "좋아" is enough:
-   - what kind of work this is: manuscript, data analysis, code, or several. Propose it from the files.
    - the five lines of `대화 설정`, with the defaults marked.
    - anything particular to this study that you should know. They may leave it for later.
    - whether to start from an earlier project folder. If so, see **Start from another folder**.
@@ -46,7 +48,6 @@ Talk to the author in their language, Korean by default.
    - enter the answers. Keep the choices in parentheses, so that the author sees what else is possible.
    - under `이 연구의 특성`, write only what the author said or the files plainly show. The rest stays
      `미정`.
-   - of `원고를 다룰 때`, `자료를 분석할 때`, and `코드를 짤 때`, keep those that apply and delete the rest.
 4. **`lessons.md`.** If absent, copy `assets/lessons.md`. If present, leave it as it is.
 5. **The pointer.** Put `assets/pointer_block.md`, word for word and markers included, at the top of both
    `CLAUDE.md` and `AGENTS.md`. Create a missing file with the block alone. Change nothing else in them.
@@ -56,9 +57,8 @@ Talk to the author in their language, Korean by default.
 
 ## Start from another folder
 
-The author names the earlier folder. From its `rules.md`, copy everything except `이 연구의 특성`, and add
-the part for this kind of work from the asset if the old file lacks it. From its `lessons.md`, copy only
-the entries whose `적용` says `모든 연구`, without their `다시 나온 곳` lines. Leave the earlier folder
+The author names the earlier folder. From its `rules.md`, copy everything except `이 연구의 특성`. From its
+`lessons.md`, copy only the entries whose `적용` says `모든 연구`, without their `다시 나온 곳` lines. Leave the earlier folder
 unchanged. Show the author which settings and how many lessons came over, since this study may need others.
 
 ## Change
@@ -108,7 +108,9 @@ First copy `CLAUDE.md` and `AGENTS.md` into `old_rules/`. If that folder exists,
    `AGENT_review_lessons.md` into `review_lessons_old/`. If the counts do not agree, leave them in place and
    say which lines are left.
 
-Delete none of the old files. Leave `AGENT_figures.md`, `figure_spec.yaml`, and `figspec.py` alone.
+Delete none of the old files. Leave `AGENT_figures.md`, `figure_spec.yaml`, and `figspec.py` alone. If
+`AGENT_figures.md` is there, add to `일하는 원칙`: `그림 작업 전에 AGENT_figures.md를 읽는다.` The old blocks held
+that pointer.
 
 The older skill also kept lessons for all manuscripts in a shared folder
 (`Z:\KKH_Research\META_SCI\review_lessons\`). Other manuscripts may still use it, so do not change it. If
