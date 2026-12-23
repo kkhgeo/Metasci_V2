@@ -13,6 +13,7 @@
 | `extraction-style-v2` | 참조 논문 PDF에서 구조, 문장 틀, 단어와 구, 문체를 뽑아 코퍼스로 정리한다 | METASCI `extraction-style` 3.1.0 |
 | `extraction-style-synthesis-v2` | 추출한 논문 3편 이상을 함께 세어 섹션별 문체 프로필을 만든다 | METASCI `extraction-style-synthesis` 1.0.0 |
 | `meta-styling-v2` | 초고의 구조와 표현을 참조 논문의 문체에 맞춘다. 내용이 그대로인지 확인한다 | METASCI `meta-styling` 5.2.1 |
+| `extraction-knowledge-v2` | 논문 PDF에서 그 논문의 발견과 인용한 지식을 원문 문장, 쪽수와 함께 뽑는다 | METASCI `extraction-knowledge` |
 
 이름에 `v2`가 붙어 있어 옛 스킬과 나란히 설치할 수 있습니다.
 
@@ -32,7 +33,7 @@ Claude Code에는 `~/.claude/skills/`, Codex에는 `~/.codex/skills/`에 링크�
 링크를 쓰지 않으려면 `skills/` 아래 두 묶음(`metasci_writing`, `metasci_extraction`) 안의 스킬 폴더를 통째로 `~/.claude/skills/`에
 복사합니다. claude.ai에서 쓰려면 같은 폴더를 zip으로 묶어 스킬로 올립니다.
 
-`extraction-style-v2`는 Python 3와 PDF 추출 프로그램이 필요합니다: `pip install pypdfium2`
+`extraction-style-v2`와 `extraction-knowledge-v2`는 Python 3와 PDF 추출 프로그램이 필요합니다: `pip install pypdfium2`
 
 ## 고칠 때
 

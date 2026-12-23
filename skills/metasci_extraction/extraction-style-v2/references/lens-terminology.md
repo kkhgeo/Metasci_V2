@@ -114,6 +114,6 @@ draft Methods section far below that density is often missing its procedural spe
 | `phrases.tsv` | every recurrent 2–4-word sequence | multi-word candidates and counts |
 | `style-vocab.md` | the transferable 11% | nothing — no overlap allowed |
 | `card.md` | the selected style layer | nothing — no glossary on the card |
-| `extraction-knowledge` output | cited knowledge claims | the definitions there may be fuller; this glossary records the paper's own usage |
+| `extraction-knowledge-v2` output | the paper's findings and cited claims | the definitions there may be fuller; this glossary records the paper's own usage |
 
 Then fill `manifest.glossary`.

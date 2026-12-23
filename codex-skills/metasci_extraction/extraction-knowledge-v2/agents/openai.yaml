@@ -1,0 +1,4 @@
+interface:
+  display_name: "Extraction Knowledge V2"
+  short_description: "Extract what a research paper found and what it cites from others, from its PDF, into a knowledge file that a manuscript can be written from"
+  default_prompt: "Use $extraction-knowledge-v2 for this task."
