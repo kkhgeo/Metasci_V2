@@ -114,3 +114,8 @@ node tools/build-agent-skills.mjs --check   # check that the build is current
 ```
 
 `docs/workflow-light.svg` and `docs/workflow-dark.svg` are the same figure with different colours. Edit both.
+
+## License
+
+[MIT](LICENSE). The writing manual in `meta-writing-v2` quotes published writing guides. Those quotations
+belong to their authors and are not covered by this license.
