@@ -10,6 +10,8 @@
 | `meta-writing-mapping-v2` | 원고의 구성(단락의 역할, 순서, 근거)을 정해 `outline.md`에 남긴다 | METASCI `meta-writing-mapping` 2.8.0 |
 | `meta-writing-v2` | 그림, 표, 데이터와 선행 문헌으로 논문 섹션의 초안을 쓴다 | METASCI `meta-writing` 1.13.0 |
 | `meta-review-v2` | 초고의 논증이 서는지, 문장이 분명한지 점검한다. 참조 논문은 없어도 된다 | METASCI `meta-review` 3.1.0 |
+| `extraction-style-v2` | 참조 논문 PDF에서 구조, 문장 틀, 단어와 구, 문체를 뽑아 코퍼스로 정리한다 | METASCI `extraction-style` 3.1.0 |
+| `extraction-style-synthesis-v2` | 추출한 논문 3편 이상을 함께 세어 섹션별 문체 프로필을 만든다 | METASCI `extraction-style-synthesis` 1.0.0 |
 
 이름에 `v2`가 붙어 있어 옛 스킬과 나란히 설치할 수 있습니다.
 
@@ -26,8 +28,10 @@ Claude Code에는 `~/.claude/skills/`, Codex에는 `~/.codex/skills/`에 링크�
 무엇을 할지 보여주기만 합니다. 링크이므로 갱신은 `git pull`이면 됩니다. Windows에서는 개발자 모드나
 관리자 권한이 필요합니다.
 
-링크를 쓰지 않으려면 `skills/metasci_writing/` 안의 스킬 폴더를 통째로 `~/.claude/skills/`에
+링크를 쓰지 않으려면 `skills/` 아래 두 묶음(`metasci_writing`, `metasci_extraction`) 안의 스킬 폴더를 통째로 `~/.claude/skills/`에
 복사합니다. claude.ai에서 쓰려면 같은 폴더를 zip으로 묶어 스킬로 올립니다.
+
+`extraction-style-v2`는 Python 3와 PDF 추출 프로그램이 필요합니다: `pip install pypdfium2`
 
 ## 고칠 때
 
