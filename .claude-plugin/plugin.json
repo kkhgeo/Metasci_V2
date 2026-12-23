@@ -1,12 +1,12 @@
 {
   "name": "metasci-v2",
-  "description": "METASCI skills, reviewed one at a time. Holds only skills that have been checked: meta-writing-mapping-v2, meta-writing-v2, meta-review-v2, extraction-style-v2, extraction-style-synthesis-v2, meta-styling-v2, and extraction-knowledge-v2.",
-  "version": "2.6.0",
+  "description": "METASCI skills, reviewed one at a time. Holds only skills that have been checked: meta-writing-mapping-v2, meta-writing-v2, meta-review-v2, extraction-style-v2, extraction-style-synthesis-v2, meta-styling-v2, extraction-knowledge-v2, meta-lesson-review, and init-workspace-v2.",
+  "version": "2.7.0",
   "author": {
     "name": "KKH"
   },
   "license": "MIT",
   "repository": "https://github.com/kkhgeo/Metasci_V2",
   "keywords": ["research", "academic-writing", "manuscript"],
-  "skills": ["./skills/metasci_writing", "./skills/metasci_extraction"]
+  "skills": ["./skills/metasci_writing", "./skills/metasci_extraction", "./skills/metasci_workspace"]
 }
