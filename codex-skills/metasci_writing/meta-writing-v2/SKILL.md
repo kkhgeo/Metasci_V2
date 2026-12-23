@@ -9,7 +9,7 @@ description: >
   prose ("이 그림 기반으로 써줘", "Figure 해석해줘").
   Not for text that already exists — rewriting a paragraph goes to meta-rewriting,
   argument review against reference papers and a sentence check to meta-review,
-  section order and outline to meta-writing-mapping, style to meta-styling. A section to be written in
+  section order and outline to meta-writing-mapping-v2, style to meta-styling. A section to be written in
   Korean goes to meta-writing-korean. Successor to meta-writing: when both are installed, use this one.
 ---
 
@@ -40,7 +40,7 @@ web for what neither covers.
 
 Take what the run needs from these places, in this order. What the user says in the request wins.
 
-1. **A structure map** from `meta-writing-mapping`: in the conversation, a file the user names, or
+1. **A structure map** from `meta-writing-mapping-v2`: in the conversation, a file the user names, or
    `outline.md` in the working folder. When there is one, follow **Writing from a Structure Map**.
 2. **The working folder itself:** look for the figures, tables, data, Knowledge files, and PDFs.
 
@@ -59,24 +59,27 @@ plan, the part for the requested section, what other sections ask of it, and the
 and open items. Take from these:
 
 - **Paragraphs:** each one's name, role, claim, evidence, and order, from the current table. Count
-  its rows; a number in the text may be out of date.
+  its rows; a number in the text may be out of date. An older map may give the evidence only in the
+  descriptions. A row marked `제안` is not agreed yet: write it when asked, and say so in the notes.
 - **Core message:** the map's own. Derive one from the claims only if the map has none.
 - **Writing rules:** tense, terms, banned phrases, which numbers may appear, how to mark a missing
   fact. They override this skill's defaults.
-- **Writing settings:** the section `집필 설정`, if the map has one (below).
+- **Writing settings:** the section `집필 설정`, if the map has one (below). It may hold writing rules too.
 - **Open questions** that touch the section.
 
 How to read it:
 
 - **The latest decision wins.** Compare the dates in the table, the descriptions, and the log. The log
   may drop a sentence that a description still contains. Skip what is marked old or removed.
-- **Separate content from notes by meaning, not by verb ending.** Why a paragraph sits where it
+- **Separate content from notes.** What follows `집필 메모:` is a note. Where a map has no such label,
+  judge by meaning, not by verb ending. Why a paragraph sits where it
   does, what is a proposal, what to check, and what changed are notes to the author. Keep them out
   of the manuscript.
 - **Do not redraft finished text.** If the map or the section file says a paragraph is written or
   approved, leave it and say so. Read it for terms, tense, and what has already been said.
 - **What the map dropped stays out of the text**, in every section, not only where the note sits. This
-  covers evidence, comparisons, and readings marked as considered but not used. Before adding
+  covers what is listed under `쓰지 않기로 한 것`, and evidence, comparisons, and readings marked as
+  considered but not used elsewhere. Before adding
   evidence that the paragraph's row does not list, search the whole map for it.
 - **The map is a plan, not evidence.** Check its numbers, claims, and figure and table labels against
   the sources. It names sources more often than it gives paths, so look for the files beside the
@@ -500,5 +503,4 @@ a self-report: it can say that this run found no issue, not that the text is cor
 
 ---
 
-**Version**: 2.0.0 (2026-12-22) — meta-writing 1.13.0 under a new name. The working instructions are
-unchanged.
+**Version**: 2.1.0 (2026-12-23). Reads the map format of meta-writing-mapping-v2 3.0.0.
