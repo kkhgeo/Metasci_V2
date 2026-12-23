@@ -32,6 +32,10 @@ Talk to the author in their language, Korean by default.
      there is none, with a blank line on each side.
    - Block present: replace what lies between its markers if the version is older. If it was edited by
      hand, show the difference and ask first.
+   - Old workspace text: if the file starts with `# CLAUDE.md — Academic Manuscript Workspace` and has
+     no `<!-- metasci:` marker, do not add the block yet. The marker would keep `init-writing-workspace`
+     from recognising the old text, and it would add its rules on top. Say so, recommend running
+     `init-writing-workspace` first, and add the block after that, or now if the author prefers.
    - File absent: create it with the block alone. `init-writing-workspace` can add its own blocks later.
    - Change nothing else in these files, except this: outside every marker block, delete a line that
      only points to `AGENT_review_lessons.md` or `REVIEW_LESSONS.md`. The same sentence inside another
