@@ -11,6 +11,7 @@
 | `meta-writing-v2` | 그림, 표, 데이터와 선행 문헌으로 논문 섹션의 초안을 쓴다 | METASCI `meta-writing` 1.13.0 |
 | `meta-review-v2` | 초고의 논증이 서는지, 문장이 분명한지 점검한다. 참조 논문은 없어도 된다 | METASCI `meta-review` 3.1.0 |
 | `extraction-style-v2` | 참조 논문 PDF에서 구조, 문장 틀, 단어와 구, 문체를 뽑아 코퍼스로 정리한다 | METASCI `extraction-style` 3.1.0 |
+| `extraction-style-synthesis-v2` | 추출한 논문 3편 이상을 함께 세어 섹션별 문체 프로필을 만든다 | METASCI `extraction-style-synthesis` 1.0.0 |
 
 이름에 `v2`가 붙어 있어 옛 스킬과 나란히 설치할 수 있습니다.
 

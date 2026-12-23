@@ -40,7 +40,7 @@ script makes the single-paper analogue explicit:
 Sections stand in for texts. The abstract is not one of them: it repeats the body,
 so a phrase used once in the abstract and once in the Results is not dispersed. Its
 counts are shown in column A and enter no total, range or floor. `per_million` is
-written so that extraction-style-synthesis can compare papers.
+written so that extraction-style-synthesis-v2 can compare papers.
 
 Sequences never cross a sentence, a clause punctuation mark, a number, or a
 symbol: "of 5 mg" is not the bundle "of mg".

@@ -1,7 +1,7 @@
 {
   "name": "metasci-v2",
-  "description": "METASCI skills, reviewed one at a time. Holds only skills that have been checked: meta-writing-mapping-v2, meta-writing-v2, meta-review-v2, and extraction-style-v2.",
-  "version": "2.3.0",
+  "description": "METASCI skills, reviewed one at a time. Holds only skills that have been checked: meta-writing-mapping-v2, meta-writing-v2, meta-review-v2, extraction-style-v2, and extraction-style-synthesis-v2.",
+  "version": "2.4.0",
   "author": {
     "name": "KKH"
   },

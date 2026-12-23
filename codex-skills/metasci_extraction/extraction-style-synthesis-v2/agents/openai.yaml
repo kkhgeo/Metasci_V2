@@ -1,0 +1,4 @@
+interface:
+  display_name: "Extraction Style Synthesis V2"
+  short_description: "Count an existing style corpus (three or more papers extracted with extraction-style-v2) across its papers: in how many papers each phrase, word, connective, an"
+  default_prompt: "Use $extraction-style-synthesis-v2 for this task."

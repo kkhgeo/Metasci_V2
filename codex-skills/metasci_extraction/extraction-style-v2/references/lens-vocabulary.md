@@ -120,7 +120,7 @@ paper:
 | dispersion | 5 texts / 10% of texts | `--min-range 2` body sections |
 
 The per-million floors cannot be applied to one paper: at 8,000 tokens, 20 per million is
-0.16 occurrences. `per_million` is written for `extraction-style-synthesis`, which applies the
+0.16 occurrences. `per_million` is written for `extraction-style-synthesis-v2`, which applies the
 published thresholds across papers.
 
 Two further columns are deterministic:

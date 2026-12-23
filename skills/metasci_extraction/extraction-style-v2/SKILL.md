@@ -119,7 +119,7 @@ extracted, how each was split, anything you had to mark or could not assess, and
 Give each paper to its own agent and ask for the manifest summary only, so that the papers' text stays
 out of this conversation. Without agents, do them one after another.
 
-Cards are never merged. For three or more papers, `extraction-style-synthesis` counts across them. Do
+Cards are never merged. For three or more papers, `extraction-style-synthesis-v2` counts across them. Do
 not start it yourself.
 
 ## When only part is wanted
@@ -133,4 +133,4 @@ Say in the report that the folder is not yet a complete corpus entry.
 
 ---
 
-**Version**: 4.0.0 (2026-12-23). Reworked from extraction-style 3.1.0. See `CHANGELOG.md`.
+**Version**: 4.0.1 (2026-12-23). Reworked from extraction-style 3.1.0. See `CHANGELOG.md`.
