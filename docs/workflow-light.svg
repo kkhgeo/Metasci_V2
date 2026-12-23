@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 900" width="860" height="900" role="img" aria-labelledby="t d">
+<title id="t">How the Metasci_V2 skills fit together</title>
+<desc id="d">Writing chain: papers to cite, extraction-knowledge-v2, knowledge files, meta-writing-mapping-v2, outline.md, meta-writing-v2, section draft, meta-review-v2, review report. Style chain: reference papers, extraction-style-v2, style corpus, extraction-style-synthesis-v2, section profiles, meta-styling-v2, revised draft. Project folder: init-workspace-v2 creates rules.md and lessons.md; meta-lesson-review records lessons in lessons.md and reviews against them.</desc>
+<!-- workflow-light.svg and workflow-dark.svg differ only in the colours of this style block. Edit both. -->
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#1f2328;font-size:14px;text-anchor:middle}
+.n{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-size:14px;font-weight:600}
+.m{fill:#59636e;font-size:13px}.h{font-size:16px;font-weight:600}.l{text-anchor:start}
+.p{fill:#f6f8fa;stroke:#d1d9e0}.f{fill:#ffffff;stroke:#9aa4ae;stroke-dasharray:4 3}
+.w{fill:#ddeeff;stroke:#2f6fb5;stroke-width:1.5}.s{fill:#dcf3ea;stroke:#23805d;stroke-width:1.5}.k{fill:#fdeed3;stroke:#a86a10;stroke-width:1.5}
+.a{fill:none;stroke:#7a848f;stroke-width:1.6;marker-end:url(#e)}.b{marker-start:url(#e)}.e{fill:#7a848f}
+</style>
+<defs><marker id="e" viewBox="0 0 8 8" refX="7.5" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="e" d="M0 0L8 4L0 8z"/></marker></defs>
+<rect class="p" x="8" y="8" width="506" height="668" rx="12"/><rect class="p" x="530" y="8" width="322" height="668" rx="12"/><rect class="p" x="8" y="692" width="844" height="200" rx="12"/>
+<text class="h l" x="26" y="36">Writing</text><text class="h l" x="548" y="36">Style</text><text class="h l" x="26" y="720">Project folder</text>
+<rect class="f" x="230" y="52" width="210" height="34" rx="17"/><text x="335" y="74">Papers to cite (PDF)</text>
+<rect class="w" x="200" y="112" width="270" height="54" rx="8"/><text class="n" x="335" y="135">extraction-knowledge-v2</text><text class="m" x="335" y="154">findings and citations, with quotes</text>
+<rect class="f" x="230" y="192" width="210" height="34" rx="17"/><text x="335" y="214">Knowledge files</text>
+<rect class="w" x="200" y="252" width="270" height="54" rx="8"/><text class="n" x="335" y="275">meta-writing-mapping-v2</text><text class="m" x="335" y="294">paragraph claims, order, evidence</text>
+<rect class="f" x="230" y="332" width="210" height="34" rx="17"/><text x="335" y="354">outline.md</text>
+<rect class="w" x="200" y="392" width="270" height="54" rx="8"/><text class="n" x="335" y="415">meta-writing-v2</text><text class="m" x="335" y="434">drafts one paragraph at a time</text>
+<rect class="f" x="230" y="472" width="210" height="34" rx="17"/><text x="335" y="494">Section draft</text>
+<rect class="w" x="200" y="542" width="270" height="54" rx="8"/><text class="n" x="335" y="565">meta-review-v2</text><text class="m" x="335" y="584">argument first, then sentences</text>
+<rect class="f" x="230" y="622" width="210" height="34" rx="17"/><text x="335" y="644">Review report</text>
+<rect class="f" x="576" y="52" width="230" height="34" rx="17"/><text x="691" y="74">Reference papers (PDF)</text>
+<rect class="s" x="546" y="112" width="290" height="54" rx="8"/><text class="n" x="691" y="135">extraction-style-v2</text><text class="m" x="691" y="154">structure, frames, words, phrases</text>
+<rect class="f" x="576" y="192" width="230" height="34" rx="17"/><text x="691" y="214">Style corpus</text>
+<rect class="s" x="546" y="252" width="290" height="54" rx="8"/><text class="n" x="691" y="275">extraction-style-synthesis-v2</text><text class="m" x="691" y="294">counts across three or more papers</text>
+<rect class="f" x="576" y="332" width="230" height="34" rx="17"/><text x="691" y="354">Section profiles</text>
+<rect class="s" x="546" y="542" width="290" height="54" rx="8"/><text class="n" x="691" y="565">meta-styling-v2</text><text class="m" x="691" y="584">fits the style, keeps the content</text>
+<rect class="f" x="576" y="622" width="230" height="34" rx="17"/><text x="691" y="644">Revised draft</text>
+<path class="a" d="M335 86V111"/>
+<path class="a" d="M335 166V191"/>
+<path class="a" d="M335 226V251"/>
+<path class="a" d="M335 306V331"/>
+<path class="a" d="M335 596V621"/>
+<path class="a" d="M691 86V111"/>
+<path class="a" d="M691 166V191"/>
+<path class="a" d="M691 226V251"/>
+<path class="a" d="M691 306V331"/>
+<path class="a" d="M691 596V621"/>
+<path class="a" d="M335 366V391"/>
+<path class="a" d="M335 446V471"/>
+<path class="a" d="M335 506V541"/>
+<path class="a" d="M691 366V541"/>
+<path class="a" d="M440 489H610V541"/>
+<path class="a" d="M440 209H492V419H471"/>
+<rect class="f" x="24" y="314" width="134" height="70" rx="17"/><text x="91" y="345">Your figures,</text><text x="91" y="363">tables, data</text>
+<path class="a" d="M91 314V279H199"/>
+<path class="a" d="M91 384V419H199"/>
+<rect class="k" x="35" y="771" width="230" height="54" rx="8"/><text class="n" x="150" y="794">init-workspace-v2</text><text class="m" x="150" y="813">sets up the folder once</text>
+<rect class="f" x="335" y="752" width="190" height="34" rx="17"/><text x="430" y="774">rules.md</text>
+<rect class="f" x="335" y="812" width="190" height="34" rx="17"/><text x="430" y="834">lessons.md</text>
+<rect class="k" x="590" y="802" width="240" height="54" rx="8"/><text class="n" x="710" y="825">meta-lesson-review</text><text class="m" x="710" y="844">records and checks lessons</text>
+<path class="a" d="M265 790H300V769H334"/>
+<path class="a" d="M265 806H300V829H334"/>
+<path class="a b" d="M526 829H589"/>
+<text class="m" x="430" y="872">lessons come from the corrections you make while working</text>
+<text class="m" x="430" y="742">how the AI works and talks in this study</text>
+</svg>

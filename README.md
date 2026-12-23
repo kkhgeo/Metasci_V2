@@ -1,47 +1,121 @@
 # Metasci_V2
 
-[METASCI](https://github.com/kkhgeo/METASCI)의 스킬을 하나씩 점검해서 옮겨 담는 저장소입니다.
-점검을 마친 스킬만 넣습니다.
+Nine agent skills for writing research papers with Claude Code or Codex. They cover the work around a
+manuscript: extracting evidence from the literature, planning the structure, drafting a section, reviewing
+the argument, and matching the style of reference papers.
 
-## 들어 있는 스킬
+The author stays in charge of the content. The skills ask for what only the author can settle, keep claims
+tied to their sources, and report what they could not check.
 
-| 스킬 | 하는 일 | 옮겨 온 판 |
-|---|---|---|
-| `meta-writing-mapping-v2` | 원고의 구성(단락의 역할, 순서, 근거)을 정해 `outline.md`에 남긴다 | METASCI `meta-writing-mapping` 2.8.0 |
-| `meta-writing-v2` | 그림, 표, 데이터와 선행 문헌으로 논문 섹션의 초안을 쓴다 | METASCI `meta-writing` 1.13.0 |
-| `meta-review-v2` | 초고의 논증이 서는지, 문장이 분명한지 점검한다. 참조 논문은 없어도 된다 | METASCI `meta-review` 3.1.0 |
-| `extraction-style-v2` | 참조 논문 PDF에서 구조, 문장 틀, 단어와 구, 문체를 뽑아 코퍼스로 정리한다 | METASCI `extraction-style` 3.1.0 |
-| `extraction-style-synthesis-v2` | 추출한 논문 3편 이상을 함께 세어 섹션별 문체 프로필을 만든다 | METASCI `extraction-style-synthesis` 1.0.0 |
-| `meta-styling-v2` | 초고의 구조와 표현을 참조 논문의 문체에 맞춘다. 내용이 그대로인지 확인한다 | METASCI `meta-styling` 5.2.1 |
-| `extraction-knowledge-v2` | 논문 PDF에서 그 논문의 발견과 인용한 지식을 원문 문장, 쪽수와 함께 뽑는다 | METASCI `extraction-knowledge` |
-| `meta-lesson-review` | 글, 분석, 그림, 코드를 저자가 바로잡을 때 배울점을 `lessons.md`에 기록하고, 검토를 요청하면 그 배울점에 어긋나는 곳만 찾는다. 글은 쓰지 않는다 | 새로 만듦 |
-| `init-workspace-v2` | 연구 폴더에 고쳐 쓸 수 있는 작업 규칙(`rules.md`)과 `lessons.md`를 넣는다. 옛 init 스킬로 만든 폴더를 옮긴다 | METASCI `init-research-principles`, `init-writing-workspace`, `init-communication-rules`, `init-review-lessons` |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/workflow-dark.svg">
+  <img src="docs/workflow-light.svg" width="860" alt="Workflow diagram. Writing: papers to cite become knowledge files, then outline.md, then a section draft, then a review report. Style: reference papers become a style corpus, then section profiles, which are used to revise the draft. Project folder: rules.md and lessons.md hold the working rules and the lessons from the author's corrections.">
+</picture>
 
-옮겨 온 스킬은 이름에 `v2`가 붙어 있어 옛 스킬과 나란히 설치할 수 있습니다.
+*Solid boxes are skills. Dashed boxes are the files they read and write.*
 
-## 설치
+## Skills
 
-Git과 Node.js가 필요합니다.
+Each skill also works on its own. You do not need to run the whole sequence.
+
+### Writing
+
+| Skill | What it does |
+|---|---|
+| [`extraction-knowledge-v2`](skills/metasci_extraction/extraction-knowledge-v2/SKILL.md) | Extracts from a paper's PDF what it found and what it cites from others. Each claim keeps its original sentence, page, and source, and a script checks them against the PDF. |
+| [`meta-writing-mapping-v2`](skills/metasci_writing/meta-writing-mapping-v2/SKILL.md) | Settles with you what each section and paragraph says, in what order, and on what evidence. The plan is saved in `outline.md`. |
+| [`meta-writing-v2`](skills/metasci_writing/meta-writing-v2/SKILL.md) | Drafts a section from your figures, tables, and data together with prior literature. With an `outline.md`, it writes one paragraph at a time. |
+| [`meta-review-v2`](skills/metasci_writing/meta-review-v2/SKILL.md) | Reviews a draft as a referee would: first whether the argument holds, then whether the sentences are clear. Reference papers are optional. |
+
+### Style
+
+| Skill | What it does |
+|---|---|
+| [`extraction-style-v2`](skills/metasci_extraction/extraction-style-v2/SKILL.md) | Turns reference papers (PDF) into a style corpus: argument structure, sentence frames, counted words and phrases, and a one-page Style Card per paper. |
+| [`extraction-style-synthesis-v2`](skills/metasci_extraction/extraction-style-synthesis-v2/SKILL.md) | Counts a corpus of three or more papers together and writes a style profile for each section. |
+| [`meta-styling-v2`](skills/metasci_extraction/meta-styling-v2/SKILL.md) | Revises a draft to follow the corpus, and checks that values, units, citations, and terms are unchanged. |
+
+### Project folder
+
+| Skill | What it does |
+|---|---|
+| [`init-workspace-v2`](skills/metasci_workspace/init-workspace-v2/SKILL.md) | Sets up a research folder with `rules.md`, which you can edit for each study, and `lessons.md`. It also converts folders set up with the older METASCI init skills. |
+| [`meta-lesson-review`](skills/metasci_writing/meta-lesson-review/SKILL.md) | Records what your corrections teach in `lessons.md`, and on request points out where new work goes against those lessons. It never writes manuscript text. |
+
+## Language
+
+Manuscript text is written in English. The skills talk to you in Korean by default, and the headings in
+`outline.md`, `rules.md`, and `lessons.md` are in Korean. The conversation language can be changed in
+`rules.md`. You can ask for a skill in English or Korean, for example:
+
+- "Extract the knowledge from this paper" / "이 논문에서 근거 뽑아줘"
+- "Write the Results from this outline" / "이 구성대로 써줘"
+- "Review the argument of this draft" / "논증 리뷰"
+
+`meta-writing-v2`, `meta-review-v2`, and `meta-styling-v2` do not handle manuscripts written in Korean.
+`meta-lesson-review` accepts both languages.
+
+## Installation
+
+You need Git and Node.js.
 
 ```
 git clone https://github.com/kkhgeo/Metasci_V2 ~/.metasci/Metasci_V2
 node ~/.metasci/Metasci_V2/tools/install-skills.mjs --apply
 ```
 
-Claude Code에는 `~/.claude/skills/`, Codex에는 `~/.codex/skills/`에 링크를 만듭니다. `--apply`를 빼면
-무엇을 할지 보여주기만 합니다. 링크이므로 갱신은 `git pull`이면 됩니다. Windows에서는 개발자 모드나
-관리자 권한이 필요합니다.
+This links the skills into `~/.claude/skills/` for Claude Code and `~/.codex/skills/` for Codex. Without
+`--apply` it only shows what it would do. The script's messages are in Korean. To update, run `git pull` in
+the cloned folder. On Windows, creating links requires Developer Mode or administrator rights.
 
-링크를 쓰지 않으려면 `skills/` 아래 세 묶음(`metasci_writing`, `metasci_extraction`, `metasci_workspace`) 안의 스킬 폴더를 통째로 `~/.claude/skills/`에
-복사합니다. claude.ai에서 쓰려면 같은 폴더를 zip으로 묶어 스킬로 올립니다.
-
-`extraction-style-v2`와 `extraction-knowledge-v2`는 Python 3와 PDF 추출 프로그램이 필요합니다: `pip install pypdfium2`
-
-## 고칠 때
-
-`skills/`만 손으로 고칩니다. `codex-skills/`는 여기서 만들어집니다.
+The skills that read PDFs, `extraction-knowledge-v2` and `extraction-style-v2`, need Python 3 and a PDF
+library:
 
 ```
-node tools/build-agent-skills.mjs           codex-skills/ 다시 만들기
-node tools/build-agent-skills.mjs --check   만든 것이 최신인지 확인
+pip install pypdfium2
 ```
+
+The scripts in the other skills use Python 3 alone.
+
+**Without links:** copy the skill folders inside `skills/metasci_writing`, `skills/metasci_extraction`, and
+`skills/metasci_workspace` into `~/.claude/skills/`. **On claude.ai:** zip a skill folder and upload it as a
+skill.
+
+## Status
+
+This is a new collection. The scripts have been tested, but most skills have not yet been used on a full
+manuscript. Check the output as you would check a co-author's draft.
+
+| Skill | Checked so far | Not checked yet |
+|---|---|---|
+| `extraction-knowledge-v2` | Regression tests; one open-access paper extracted | Scanned PDFs, Korean papers, several papers at once |
+| `meta-writing-mapping-v2` | Tests of the structure map script | Use on a real manuscript |
+| `meta-writing-v2` | Earlier versions, on one Discussion paragraph | The current version; paragraphs based on figures or data |
+| `meta-review-v2` | One Discussion paragraph with its `outline.md` | Several paragraphs, Results with figures, use with reference papers |
+| `extraction-style-v2` | Regression tests; text and counts from 13 open-access papers | The steps where the model reads and writes; Korean papers |
+| `extraction-style-synthesis-v2` | Regression tests; counts across the same 13 papers | The written section profiles |
+| `meta-styling-v2` | Regression tests; the preservation check on 13 papers; one invented paragraph | Use on a real manuscript |
+| `init-workspace-v2` | Its folder conversion steps, on two test folders | Use in a new session or a real research folder |
+| `meta-lesson-review` | Nothing beyond packaging checks | Use in a real session |
+
+## Relation to METASCI
+
+These skills come from [METASCI](https://github.com/kkhgeo/METASCI), a larger collection. Each one is
+reviewed and revised before it is moved here. Moved skills carry a `-v2` suffix, so they can be installed
+beside the originals. `meta-lesson-review` is new. Changes to each skill are recorded in its `CHANGELOG.md`.
+
+## Development
+
+Edit only `skills/`. The Codex build in `codex-skills/` is generated from it, and both are committed.
+
+```
+node tools/build-agent-skills.mjs           # rebuild codex-skills/
+node tools/build-agent-skills.mjs --check   # check that the build is current
+```
+
+`docs/workflow-light.svg` and `docs/workflow-dark.svg` are the same figure with different colours. Edit both.
+
+## License
+
+[MIT](LICENSE). The writing manual in `meta-writing-v2` quotes published writing guides. Those quotations
+belong to their authors and are not covered by this license.
