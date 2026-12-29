@@ -66,15 +66,13 @@ Show this as it stands, in the author's language. They answer with one number.
 > 2. **짧게**: 결론만
 > 3. **자세히**: 근거와 과정까지, 전문용어를 풀어서
 >
+> 셋 모두 항공 정비 매뉴얼처럼 한 문장에 한 가지만, 조건을 먼저 씁니다.
 > 번호 하나만 적어 주세요. 그냥 "좋아"라고 하시면 1번입니다.
 
-| Choice | `길이` | `말투` |
-|---|---|---|
-| 1 | 보통 | 담백하게 |
-| 2 | 결론만 | 담백하게 |
-| 3 | 자세히 | 쉽게 풀어서 |
-
-A choice sets these two lines of `대화 설정`. The other lines keep their values.
+Write the number and its name on the line `답변 방식`. `rules.md` holds the concrete rules of all three choices
+and the common ones; keep them all, so that a later change is one number. If an older `rules.md` has `길이`
+and `말투` instead, offer to replace those two lines with `답변 방식` and its rules, keeping what the author
+wrote.
 
 ## Start from another folder
 
