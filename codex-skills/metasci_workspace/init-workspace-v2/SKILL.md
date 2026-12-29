@@ -38,9 +38,8 @@ Talk to the author in their language, Korean by default.
      Show it and ask.
    - Files from the older skills: do **Upgrade** along with the steps below.
 2. **Ask once**, in one message, with your proposal already filled in, so that "좋아" is enough:
-   - the six settings of `대화 설정`: show `assets/settings_menu.md` as it stands, in the author's language,
-     with its numbers. They answer with numbers such as `2-3, 4-2`; plain words are fine too. A setting they
-     do not name keeps its default. If a number does not exist, ask about that one only.
+   - how the AI should talk: show the three choices under **Conversation choices**, and nothing about the
+     single settings behind them.
    - anything particular to this study that you should know. They may leave it for later.
    - whether to start from an earlier project folder. If so, see **Start from another folder**.
 
@@ -56,6 +55,26 @@ Talk to the author in their language, Korean by default.
    time by hand or by asking. Say that a new conversation reads it from the start, and that
    automatic recording can miss something in a long one, which "배울점 정리해줘" picks up.
 
+## Conversation choices
+
+Show this as it stands, in the author's language. They answer with one number.
+
+> AI가 어떻게 답하면 좋을까요?
+>
+> 1. **보통** (기본): 결론과 필요한 까닭을 담백하게
+> 2. **짧게**: 결론만
+> 3. **자세히**: 근거와 과정까지, 전문용어를 풀어서
+>
+> 번호 하나만 적어 주세요. 그냥 "좋아"라고 하시면 1번입니다.
+
+| Choice | `길이` | `말투` |
+|---|---|---|
+| 1 | 보통 | 담백하게 |
+| 2 | 결론만 | 담백하게 |
+| 3 | 자세히 | 쉽게 풀어서 |
+
+A choice sets these two lines of `대화 설정`. The other lines keep their values.
+
 ## Start from another folder
 
 The author names the earlier folder. From its `rules.md`, copy everything except `이 연구의 특성`. From its
@@ -64,10 +83,8 @@ unchanged. Show the author which settings and how many lessons came over, since 
 
 ## Change
 
-When the author wants to change the conversation settings without saying which, show
-`assets/settings_menu.md` again with `(지금)` after the choice in force for each setting, in place of the line
-about defaults. If their `rules.md` has no numbers or lacks a setting, the numbers of the menu still
-apply: change the value on its line, and offer the missing setting.
+When the author wants to change how the AI talks without saying what, show the three choices again. If they
+name one thing ("영어로 답해줘", "묻지 말고 고쳐"), change only that line of `대화 설정`.
 
 When the author asks for a different rule or setting, change that line of `rules.md` and nothing else, show
 it before and after, and follow it from then on. If a request made in passing sounds like a lasting
