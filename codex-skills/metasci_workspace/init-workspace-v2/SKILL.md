@@ -38,7 +38,7 @@ Talk to the author in their language, Korean by default.
      Show it and ask.
    - Files from the older skills: do **Upgrade** along with the steps below.
 2. **Ask once**, in one message, with your proposal already filled in, so that "좋아" is enough:
-   - how the AI should talk: show the three choices under **Conversation choices**, and nothing about the
+   - how the AI should talk: show the four choices under **Conversation choices**, and nothing about the
      single settings behind them.
    - anything particular to this study that you should know. They may leave it for later.
    - whether to start from an earlier project folder. If so, see **Start from another folder**.
@@ -64,12 +64,13 @@ Show this as it stands, in the author's language. They answer with one number.
 > 1. **보통** (기본): 결론과 필요한 까닭을 담백하게
 > 2. **짧게**: 결론만
 > 3. **자세히**: 근거와 과정까지, 전문용어를 풀어서
+> 4. **규칙 없이**: AI가 평소대로
 >
-> 셋 모두 항공 정비 매뉴얼처럼 한 문장에 한 가지만, 조건을 먼저 씁니다.
+> 1, 2, 3은 모두 항공 정비 매뉴얼처럼 한 문장에 한 가지만, 조건을 먼저 씁니다.
 > 번호 하나만 적어 주세요. 그냥 "좋아"라고 하시면 1번입니다.
 
-Write the number and its name on the line `답변 방식`. `rules.md` holds the concrete rules of all three choices
-and the common ones; keep them all, so that a later change is one number. If an older `rules.md` has `길이`
+Write the number and its name on the line `답변 방식`. `rules.md` holds the concrete rules of choices 1 to 3
+and the common ones, which 4 leaves unused; keep them all, so that a later change is one number. If an older `rules.md` has `길이`
 and `말투` instead, offer to replace those two lines with `답변 방식` and its rules, keeping what the author
 wrote.
 
@@ -81,7 +82,7 @@ unchanged. Show the author which settings and how many lessons came over, since 
 
 ## Change
 
-When the author wants to change how the AI talks without saying what, show the three choices again. If they
+When the author wants to change how the AI talks without saying what, show the four choices again. If they
 name one thing ("영어로 답해줘", "묻지 말고 고쳐"), change only that line of `대화 설정`.
 
 When the author asks for a different rule or setting, change that line of `rules.md` and nothing else, show
