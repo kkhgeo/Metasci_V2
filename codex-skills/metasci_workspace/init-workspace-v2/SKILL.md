@@ -38,7 +38,9 @@ Talk to the author in their language, Korean by default.
      Show it and ask.
    - Files from the older skills: do **Upgrade** along with the steps below.
 2. **Ask once**, in one message, with your proposal already filled in, so that "좋아" is enough:
-   - the six lines of `대화 설정`, with the defaults marked.
+   - the six settings of `대화 설정`: show `assets/settings_menu.md` as it stands, in the author's language,
+     with its numbers. They answer with numbers such as `2-3, 4-2`; plain words are fine too. A setting they
+     do not name keeps its default. If a number does not exist, ask about that one only.
    - anything particular to this study that you should know. They may leave it for later.
    - whether to start from an earlier project folder. If so, see **Start from another folder**.
 
@@ -61,6 +63,11 @@ The author names the earlier folder. From its `rules.md`, copy everything except
 unchanged. Show the author which settings and how many lessons came over, since this study may need others.
 
 ## Change
+
+When the author wants to change the conversation settings without saying which, show
+`assets/settings_menu.md` again with `(지금)` after the choice in force for each setting, in place of the line
+about defaults. If their `rules.md` has no numbers or lacks a setting, the numbers of the menu still
+apply: change the value on its line, and offer the missing setting.
 
 When the author asks for a different rule or setting, change that line of `rules.md` and nothing else, show
 it before and after, and follow it from then on. If a request made in passing sounds like a lasting
