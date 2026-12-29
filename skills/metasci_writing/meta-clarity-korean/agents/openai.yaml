@@ -1,0 +1,4 @@
+interface:
+  display_name: "Meta Clarity Korean"
+  short_description: "Repair only the places where a Korean draft stops its reader"
+  default_prompt: "Use $meta-clarity-korean for this task."
