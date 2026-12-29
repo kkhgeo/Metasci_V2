@@ -11,7 +11,7 @@ description: >
   when they are installed too, use this one.
 allowed-tools: [Read, Write, Edit, Glob, Grep, Bash]
 metadata:
-  version: "3.0.0"
+  version: "3.1.0"
 ---
 
 # Init Workspace V2
@@ -39,7 +39,7 @@ Talk to the author in their language, Korean by default.
      Show it and ask.
    - Files from the older skills: do **Upgrade** along with the steps below.
 2. **Ask once**, in one message, with your proposal already filled in, so that "좋아" is enough:
-   - the five lines of `대화 설정`, with the defaults marked.
+   - the six lines of `대화 설정`, with the defaults marked.
    - anything particular to this study that you should know. They may leave it for later.
    - whether to start from an earlier project folder. If so, see **Start from another folder**.
 
@@ -123,4 +123,4 @@ Delete the pointer block from `CLAUDE.md` and `AGENTS.md`, and a file that held 
 
 ---
 
-**Version**: 3.0.0 (2026-12-23). See `CHANGELOG.md`.
+**Version**: 3.1.0 (2026-12-29). See `CHANGELOG.md`.
