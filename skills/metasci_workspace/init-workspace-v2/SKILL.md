@@ -11,7 +11,7 @@ description: >
   when they are installed too, use this one.
 allowed-tools: [Read, Write, Edit, Glob, Grep, Bash]
 metadata:
-  version: "3.0.0"
+  version: "3.1.0"
 ---
 
 # Init Workspace V2
@@ -39,7 +39,8 @@ Talk to the author in their language, Korean by default.
      Show it and ask.
    - Files from the older skills: do **Upgrade** along with the steps below.
 2. **Ask once**, in one message, with your proposal already filled in, so that "좋아" is enough:
-   - the five lines of `대화 설정`, with the defaults marked.
+   - how the AI should talk: show the four choices under **Conversation choices**, and nothing about the
+     single settings behind them.
    - anything particular to this study that you should know. They may leave it for later.
    - whether to start from an earlier project folder. If so, see **Start from another folder**.
 
@@ -55,6 +56,25 @@ Talk to the author in their language, Korean by default.
    time by hand or by asking. Say that a new conversation reads it from the start, and that
    automatic recording can miss something in a long one, which "배울점 정리해줘" picks up.
 
+## Conversation choices
+
+Show this as it stands, in the author's language. They answer with one number.
+
+> AI가 어떻게 답하면 좋을까요?
+>
+> 1. **보통** (기본): 결론과 필요한 까닭을 담백하게
+> 2. **짧게**: 결론만
+> 3. **자세히**: 근거와 과정까지, 전문용어를 풀어서
+> 4. **규칙 없이**: AI가 평소대로
+>
+> 1, 2, 3은 모두 항공 정비 매뉴얼처럼 한 문장에 한 가지만, 조건을 먼저 씁니다.
+> 번호 하나만 적어 주세요. 그냥 "좋아"라고 하시면 1번입니다.
+
+Write the number and its name on the line `답변 방식`. `rules.md` holds the concrete rules of choices 1 to 3
+and the common ones, which 4 leaves unused; keep them all, so that a later change is one number. If an older `rules.md` has `길이`
+and `말투` instead, offer to replace those two lines with `답변 방식` and its rules, keeping what the author
+wrote.
+
 ## Start from another folder
 
 The author names the earlier folder. From its `rules.md`, copy everything except `이 연구의 특성`. From its
@@ -62,6 +82,9 @@ The author names the earlier folder. From its `rules.md`, copy everything except
 unchanged. Show the author which settings and how many lessons came over, since this study may need others.
 
 ## Change
+
+When the author wants to change how the AI talks without saying what, show the four choices again. If they
+name one thing ("영어로 답해줘", "묻지 말고 고쳐"), change only that line of `대화 설정`.
 
 When the author asks for a different rule or setting, change that line of `rules.md` and nothing else, show
 it before and after, and follow it from then on. If a request made in passing sounds like a lasting
@@ -123,4 +146,4 @@ Delete the pointer block from `CLAUDE.md` and `AGENTS.md`, and a file that held 
 
 ---
 
-**Version**: 3.0.0 (2026-12-23). See `CHANGELOG.md`.
+**Version**: 3.1.0 (2026-12-29). See `CHANGELOG.md`.
