@@ -1,4 +1,4 @@
 interface:
   display_name: "Meta Policy Korean"
-  short_description: "Write a Korean policy report from an outline or a topic"
+  short_description: "Write a Korean policy text and improve it over several passes"
   default_prompt: "Use $meta-policy-korean for this task."

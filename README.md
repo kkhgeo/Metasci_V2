@@ -39,7 +39,7 @@ Each skill also works on its own. You do not need to run the whole sequence.
 
 | Skill | What it does |
 |---|---|
-| [`meta-policy-korean`](skills/metasci_writing/meta-policy-korean/SKILL.md) | Writes a Korean policy report, brief, or policy paper from an `outline.md` or from a topic alone. It ties each recommendation to its evidence, the body that acts, and the timing, and asks you for what is missing. |
+| [`meta-policy-korean`](skills/metasci_writing/meta-policy-korean/SKILL.md) | Writes a Korean policy report, brief, or policy paper from an `outline.md`, a topic, or a draft. It then goes over the text in several passes, adding what the reader needs and cutting what they do not. |
 
 ### Project folder
 
@@ -102,7 +102,7 @@ manuscript. Check the output as you would check a co-author's draft.
 | `extraction-style-v2` | Regression tests; text and counts from 13 open-access papers | The steps where the model reads and writes; Korean papers |
 | `extraction-style-synthesis-v2` | Regression tests; counts across the same 13 papers | The written section profiles |
 | `meta-styling-v2` | Regression tests; the preservation check on 13 papers; one invented paragraph | Use on a real manuscript |
-| `meta-policy-korean` | Part of a section from a real topic; one paragraph from an invented map | Use on a full report; comparison with reports from other institutes |
+| `meta-policy-korean` | One paragraph of a real manuscript, in the session that made the skill | Use on a full report; comparison with reports from other institutes |
 | `init-workspace-v2` | Its folder conversion steps, on two test folders | Use in a new session or a real research folder |
 | `meta-lesson-review` | Nothing beyond packaging checks | Use in a real session |
 
