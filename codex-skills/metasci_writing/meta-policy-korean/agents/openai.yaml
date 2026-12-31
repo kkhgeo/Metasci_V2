@@ -1,0 +1,4 @@
+interface:
+  display_name: "Meta Policy Korean"
+  short_description: "Plan, write, or review a Korean policy report so that its reader can decide"
+  default_prompt: "Use $meta-policy-korean for this task."

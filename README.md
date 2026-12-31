@@ -1,6 +1,6 @@
 # Metasci_V2
 
-Nine agent skills for writing research papers with Claude Code or Codex. They cover the work around a
+Ten agent skills for writing research papers and Korean policy reports with Claude Code or Codex. They cover the work around a
 manuscript: extracting evidence from the literature, planning the structure, drafting a section, reviewing
 the argument, and matching the style of reference papers.
 
@@ -35,6 +35,12 @@ Each skill also works on its own. You do not need to run the whole sequence.
 | [`extraction-style-synthesis-v2`](skills/metasci_extraction/extraction-style-synthesis-v2/SKILL.md) | Counts a corpus of three or more papers together and writes a style profile for each section. |
 | [`meta-styling-v2`](skills/metasci_extraction/meta-styling-v2/SKILL.md) | Revises a draft to follow the corpus, and checks that values, units, citations, and terms are unchanged. |
 
+### Korean policy text
+
+| Skill | What it does |
+|---|---|
+| [`meta-policy-korean`](skills/metasci_writing/meta-policy-korean/SKILL.md) | Plans, writes, or reviews a Korean policy report, brief, or policy paper. It ties each recommendation to its evidence, the body that acts, and the timing, and asks you for what is missing. |
+
 ### Project folder
 
 | Skill | What it does |
@@ -44,13 +50,14 @@ Each skill also works on its own. You do not need to run the whole sequence.
 
 ## Language
 
-Manuscript text is written in English. The skills talk to you in Korean by default, and the headings in
+Manuscript text is written in English, except in `meta-policy-korean`. The skills talk to you in Korean by default, and the headings in
 `outline.md`, `rules.md`, and `lessons.md` are in Korean. The conversation language can be changed in
 `rules.md`. You can ask for a skill in English or Korean, for example:
 
 - "Extract the knowledge from this paper" / "이 논문에서 근거 뽑아줘"
 - "Write the Results from this outline" / "이 구성대로 써줘"
 - "Review the argument of this draft" / "논증 리뷰"
+- "Review this Korean policy report" / "정책 보고서 점검해줘"
 
 `meta-writing-v2`, `meta-review-v2`, and `meta-styling-v2` do not handle manuscripts written in Korean.
 `meta-lesson-review` accepts both languages.
@@ -95,6 +102,7 @@ manuscript. Check the output as you would check a co-author's draft.
 | `extraction-style-v2` | Regression tests; text and counts from 13 open-access papers | The steps where the model reads and writes; Korean papers |
 | `extraction-style-synthesis-v2` | Regression tests; counts across the same 13 papers | The written section profiles |
 | `meta-styling-v2` | Regression tests; the preservation check on 13 papers; one invented paragraph | Use on a real manuscript |
+| `meta-policy-korean` | An excerpt of one published article; one section from invented material | Use on a full report; comparison with reports from other institutes |
 | `init-workspace-v2` | Its folder conversion steps, on two test folders | Use in a new session or a real research folder |
 | `meta-lesson-review` | Nothing beyond packaging checks | Use in a real session |
 
@@ -102,7 +110,7 @@ manuscript. Check the output as you would check a co-author's draft.
 
 These skills come from [METASCI](https://github.com/kkhgeo/METASCI), a larger collection. Each one is
 reviewed and revised before it is moved here. Moved skills carry a `-v2` suffix, so they can be installed
-beside the originals. `meta-lesson-review` is new. Changes to each skill are recorded in its `CHANGELOG.md`.
+beside the originals. `meta-lesson-review` and `meta-policy-korean` are new. Changes to each skill are recorded in its `CHANGELOG.md`.
 
 ## Development
 
