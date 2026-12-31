@@ -1,111 +1,129 @@
 ---
 name: meta-policy-korean
 description: |
-  Plan, write, or review a Korean policy text: a research institute report, a short policy brief, or a
-  policy paper for a journal. Unlike a scientific paper, it has to help someone decide, so the skill works
-  from a table that ties each recommendation to its evidence, the body that acts, the means, and the
-  timing. Use for "정책 보고서 써줘", "정책 보고서 구성 잡아줘", "정책 제언 작성", "정책 제언 점검", "정책
-  보고서 리뷰", "정책 브리프", "개선방안 절 써줘", "정책 논문", "Korean policy report". For these requests
-  prefer this over meta-writing-korean when both are installed. Not for scientific papers in Korean
-  (meta-writing-korean), sentence proofreading (meta-clarity-korean), a named reviewer panel
-  (meta-proofreading-korean), or English manuscripts (meta-writing-v2, meta-review-v2).
+  Write a Korean policy text that does not exist yet, from an outline.md (맵핑) or from a topic alone: a
+  research institute report, a policy brief, or a policy paper for a journal, whole or one section at a
+  time. Use for "정책 보고서 써줘", "이 주제로 정책 보고서 써줘", "맵핑대로 정책 보고서 써줘", "개선방안 절
+  써줘", "정책 제언 써줘", "정책 브리프 써줘", "정책 논문 써줘", "write a Korean policy report". For these
+  requests prefer this over meta-writing-korean when both are installed. Not for scientific papers in Korean
+  (meta-writing-korean), for reviewing or rewriting a text that exists (meta-rewriting-korean,
+  meta-clarity-korean, meta-proofreading-korean), for the structure alone (meta-writing-mapping-v2), or
+  for English manuscripts (meta-writing-v2).
 ---
 
 # Meta-Policy-Korean
 
 A scientific paper answers a question and is judged on whether the answer holds. A policy text also has
 to let someone decide what to do. Its reader asks: what is wrong, what should be done, by whom, on what
-grounds, and how sure is that? Every step below serves those questions.
+grounds, and how sure is that? Write so that the text answers these.
 
 Talk to the author in Korean unless they write in another language. The text itself is in Korean.
 
-Read `references/rules.md` before any of the three jobs. Read `references/shapes.md` when planning, when
-writing a whole section, or when the order of a draft is in question.
+## What comes in, what goes out
 
-## Which job
+| The author gives | Start with | Then |
+|---|---|---|
+| an `outline.md`, or a structure settled in the conversation | **From a map** | write one paragraph at a time, or the whole section if asked |
+| a topic, with or without material | **From a topic** | make a short plan, then write one section at a time |
 
-| The author has | Job |
-|---|---|
-| material, but no order yet | **Plan** |
-| a plan, or a clear request for one section | **Write** |
-| a draft | **Review** |
+Material can be the author's figures, tables, data, and notes, Knowledge files, papers, statutes, and earlier
+reports. Look in the working folder before asking for it.
 
-If they ask for a section and there is no plan, make the recommendation table for that section first.
-Ask only what would change the result. Otherwise say what you assumed and go on.
+What goes out is the Korean text, its sources, and the questions that only the author can answer.
 
-## The recommendation table (권고표)
+## Before writing
 
-All three jobs use it. It has one row for each recommendation:
+Read `references/rules.md`, and `references/shapes.md` when there is no settled order. A format required by
+the institution or journal comes before anything in this skill.
+
+### From a map
+
+The map is the plan. Do not make another one.
+
+1. List its headings first, then read the core message, `집필 설정`, the part for the requested section,
+   `쓰지 않기로 한 것`, and the open questions. The latest dated decision wins.
+2. Text after `집필 메모:` is for you, not for the reader. What the map dropped stays out. A row marked `제안`
+   is not agreed yet: write it when asked, and say so.
+3. The map is not evidence. Open the sources it names.
+4. A map says what a paragraph claims and on what evidence. It may not say who acts, by what means, or when.
+   For each paragraph that recommends something, look for these in the material, and ask for what is left.
+5. If the evidence contradicts a claim in the map, show it to the author before writing that paragraph.
+
+Do not edit the map. Say which decisions it should record.
+
+### From a topic
+
+A topic such as "가뭄 대비 지하수 관리" is not yet something to write. Turn it into a plan first.
+
+1. **Question.** Propose the one question the text answers, for whom, and the kind of text
+   (`shapes.md`). If the topic allows quite different questions, offer two or three and recommend one.
+2. **Material.** Read what the author has. Then search for what is missing: the statute in force, the
+   government plan, official statistics, institute reports, and studies. Use only what you have opened. An
+   abstract supports only what the abstract says.
+3. **Findings.** List what the material shows, each with its source.
+4. **Recommendations.** Fill the table below from the findings. If the material supports the diagnosis but no
+   recommendation yet, say so, and say what evidence is missing.
+5. **Order.** Choose it from `shapes.md`, with one line for each section on what it settles for the reader.
+
+Show the plan and the questions in one message. For a whole report, wait for the author's answer, because
+everything rests on the question. If they asked for one section or said to go ahead, write on with the
+recommended answers and say which were assumed. Save the plan as `outline.md` if they want to continue in
+another session, in the format of `meta-writing-mapping-v2`.
+
+If they want to work out the structure closely first, suggest `meta-writing-mapping-v2`.
+
+### The recommendation table (권고표)
+
+One row for each recommendation:
 
 | 권고 | 근거 | 누가 | 수단 | 언제 | 확실한 정도 |
 |---|---|---|---|---|---|
-| what should change, in one sentence | where in the text or the sources the support is | the body that would act | law, decree, guideline, budget, organisation, survey | a date, or what has to come first | what is known, and what is not |
+| what should change, in one sentence | the finding and its source | the body that would act | law, decree, guideline, budget, organisation, survey | a date, or what has to come first | what is known, and what is not |
 
-- Fill a cell only from the author's material or a source you have opened. An empty cell is a result:
-  write `[확인: …]` and ask.
-- Which body has the authority is a fact. Check the statute or the ministry's own page, note the date,
-  and say so if you could not. Government bodies are renamed and duties move, so do not rely on memory.
-- A row without support in `근거` is not yet a recommendation. Call it a `검토 과제`, or ask for the
-  evidence.
+- Fill a cell only from the author's material or a source you have opened. Otherwise write `[확인: …]`.
+- Which body has the authority is a fact. Check the statute or the ministry's own page and note the date.
+  Government bodies are renamed and duties move, so do not rely on memory.
+- A row without support in `근거` is not a recommendation yet. Call it a `검토 과제`, or ask for the evidence.
 
-## Plan
+The table is for planning. It goes into the text only if the author wants it there.
 
-1. Settle three things: the kind of text, the reader who decides, and the one question the text answers
-   for that reader. If the institution or journal has a required format, it comes before anything here.
-2. Read the material. List the findings that bear on the question, each with its place.
-3. Fill the recommendation table. Look at it from both sides: a recommendation without a finding, and an
-   important finding that leads to no recommendation.
-4. Choose the order from `references/shapes.md`. Give each section one line that says what it settles for
-   the reader.
-5. Show the question, the table, the order, and what the author has to decide. Save it to a file if they
-   want to write from it later. An existing `outline.md` keeps its format; add the table to it.
+## Writing
 
-## Write
-
-1. Take the section's part of the plan. State which recommendations or findings it carries.
-2. Write in prose, in the plain `-다` style. Use itemized lines only where rule 9 allows.
-3. Follow the rules, but do not make them visible. A recommendation is a normal sentence with an actor
-   and an action, not a filled-in form. A paragraph can name the actor once for several actions.
+1. Say in one line what the paragraph or section tells the reader, and ask what is still open. With nothing
+   to ask, write.
+2. Write connected prose in the plain `-다` style. Use itemized lines only where rule 9 allows. If the author
+   has given their own earlier writing, follow its tone.
+3. Follow the rules without making them visible. A recommendation is a normal sentence with an actor and an
+   action, not a filled-in form. A paragraph can name the actor once for several actions.
 4. Leave `[확인: …]` where a fact is missing. Never supply a figure, article number, body, date, cost, or
-   source to make a paragraph complete.
-   A sentence that joins the evidence to the recommendation is also a claim. If the material does not
-   support it, ask.
-5. Read the result against the table. Each recommendation keeps the strength and scope it has there.
-6. Give the text first, then the open items as questions that can be answered in one line.
+   source to make a paragraph complete. A sentence that joins the evidence to the recommendation is also a
+   claim: if the material does not support it, ask.
+5. Cite outside sources where they are used, in the style the institution or journal asks for, otherwise
+   `저자(연도)` or `기관(연도)`. Restate in your own words. Quote a statute exactly, or not at all.
+6. Before handing over, read the text once as the person who has to decide. Check every figure, body,
+   article, and citation against its source, and check that each recommendation keeps the strength and scope
+   it has in the table or the map. Correct what fails. Do not turn this into a report.
 
 Write the summary last, from the finished text.
 
-## Review
+## Handing over
 
-1. Build the recommendation table from the draft alone. This shows more than reading for faults: the
-   empty cells are where the reader cannot act.
-2. Go through the rules. Report a place only if you can say what the reader could not decide, or would
-   decide wrongly. A rule that is merely not followed is not a finding. The author may have a reason, and
-   a review article owes its reader less than a commissioned report.
-3. Judge by the kind of text and by how much of it you have seen. In an excerpt, the actor or the
-   evidence may stand in a part you were not given. Then ask, and do not report it as missing. Judge a
-   published text by the law and the bodies of its own time, and list separately what has changed since.
-4. Report:
-   - **총평.** Whether the reader can decide from this text, and the one or two things that matter most.
-   - **권고표.** As the draft stands, with the empty cells marked.
-   - **고칠 것**, most serious first. Quote the passage, say what the reader would miss, and give a
-     revision when the draft already holds what it needs.
-   - **여쭐 것.** What only the author can settle.
-   - **확인하지 못한 것.** Statutes, figures, and sections not checked.
-5. Do not correct sentences here. If they get in the way, say so in one line and offer
-   `meta-clarity-korean`.
+1. **본문.**
+2. **자료.** The sources used, with the address and the date opened for web pages. Mark those read only as
+   an abstract or a summary.
+3. **여쭐 것.** Questions that can be answered in one line, most important first, and what you assumed.
 
-Change the author's file only after they accept the text.
+Then wait. Put the answers in, revise, and go on to the next paragraph or section. When the author accepts a
+part, save it in the file the map names or the one they choose, without touching the text already there. After
+the last section, check that summary, body, and conclusion give the same recommendations.
 
 ## Limits
 
-- The rules rest on a few guides and two of the author's own articles. `references/rules.md` marks which
-  is which. They have not been checked against a set of reports, so present a rule marked `제안` as a
-  suggestion.
-- The author's wording and the institution's custom win over a rule marked `관행` or `제안`.
-- What is politically feasible or desirable is the author's judgement. Say what the evidence supports,
-  not which policy you prefer.
+- `references/rules.md` marks each rule as `원칙`, `관행`, or `제안`. The author's decision and the
+  institution's custom win over a rule marked `관행` or `제안`.
+- What is politically feasible or desirable is the author's judgement. Say what the evidence supports, not
+  which policy you prefer.
 
 ---
 
-**Version**: 1.0.0 (2026-12-31). See `CHANGELOG.md`.
+**Version**: 1.1.0 (2026-12-31). See `CHANGELOG.md`.

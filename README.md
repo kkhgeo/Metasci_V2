@@ -39,7 +39,7 @@ Each skill also works on its own. You do not need to run the whole sequence.
 
 | Skill | What it does |
 |---|---|
-| [`meta-policy-korean`](skills/metasci_writing/meta-policy-korean/SKILL.md) | Plans, writes, or reviews a Korean policy report, brief, or policy paper. It ties each recommendation to its evidence, the body that acts, and the timing, and asks you for what is missing. |
+| [`meta-policy-korean`](skills/metasci_writing/meta-policy-korean/SKILL.md) | Writes a Korean policy report, brief, or policy paper from an `outline.md` or from a topic alone. It ties each recommendation to its evidence, the body that acts, and the timing, and asks you for what is missing. |
 
 ### Project folder
 
@@ -57,7 +57,7 @@ Manuscript text is written in English, except in `meta-policy-korean`. The skill
 - "Extract the knowledge from this paper" / "이 논문에서 근거 뽑아줘"
 - "Write the Results from this outline" / "이 구성대로 써줘"
 - "Review the argument of this draft" / "논증 리뷰"
-- "Review this Korean policy report" / "정책 보고서 점검해줘"
+- "Write a Korean policy report on this topic" / "이 주제로 정책 보고서 써줘"
 
 `meta-writing-v2`, `meta-review-v2`, and `meta-styling-v2` do not handle manuscripts written in Korean.
 `meta-lesson-review` accepts both languages.
@@ -102,7 +102,7 @@ manuscript. Check the output as you would check a co-author's draft.
 | `extraction-style-v2` | Regression tests; text and counts from 13 open-access papers | The steps where the model reads and writes; Korean papers |
 | `extraction-style-synthesis-v2` | Regression tests; counts across the same 13 papers | The written section profiles |
 | `meta-styling-v2` | Regression tests; the preservation check on 13 papers; one invented paragraph | Use on a real manuscript |
-| `meta-policy-korean` | An excerpt of one published article; one section from invented material | Use on a full report; comparison with reports from other institutes |
+| `meta-policy-korean` | Part of a section from a real topic; one paragraph from an invented map | Use on a full report; comparison with reports from other institutes |
 | `init-workspace-v2` | Its folder conversion steps, on two test folders | Use in a new session or a real research folder |
 | `meta-lesson-review` | Nothing beyond packaging checks | Use in a real session |
 
